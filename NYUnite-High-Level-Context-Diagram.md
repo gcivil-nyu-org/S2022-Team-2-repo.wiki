@@ -4,8 +4,38 @@
 
 ## **User Personas**
 ***
-### **User**
-
 ### **Administrator**
 
+### **User**
+
 ### **External Data Source**
+
+## *Epics*
+***
+### *User Management - Administrator*
+* As an admin, I want to be able to remove users, so that I can manage the network if needed.
+* As an admin, I want to be able to manage users, so that I can perform administrative tasks.
+* As an admin, I want to be able to mediate/review reports from users so that I can moderate the platform.
+
+### *Database Maintenance - Administrator*
+* As an admin, I want to be able to maintain the database so that the data received is accurate and relevant.
+
+### *Profile/Account Management - User*
+* As a user, I want to add or update preferences, so that I can keep my profile up to date.
+* As a user, I want to be able to create, update and delete my profile so that I can interact with the system.
+* As a user, I want to be able to log into my account using my username and password so that I can access my profile.
+* As a user, I want to be able to reset my password so that I can access my profile in case I get locked out.
+
+### *Connection Management - User*
+* As a user, I want to be able to add/skip user recommendations so that I can connect with people of my choice.
+* As a user, I want to be able to accept/decline friend requests so that I can choose whether to connect with someone or not.
+* As a user, I want to be able to search and add fellow NYU students by NetID so that I can use the platform for people I already know.
+* As a user, I want to be able to report other users so that they are held accountable for inappropriate behavior and system abuse.
+
+### *User Communication - User*
+* As a user, I want to be able to chat with my connections so that I can get to know them better.
+
+### *Provide Data on Attractions and Upcoming Events - External Data Source*
+* As a data source, I want to supply up-to-date information on events, restaurants, and more, so that the system can provide activity recommendations to users.
+* As a data source, I want to receive system input so that I can provide appropriate data as requested.
+
