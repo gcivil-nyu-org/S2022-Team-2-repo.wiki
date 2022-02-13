@@ -9,6 +9,9 @@
 ### **User**
 
 ### **External Data Source**
+* Yelp Fusion will be the main external data source in providing business endpoints, event endpoints and featured events (updated by Yelp’s community managers).
+* Request is user-driven. Users will provide their choice on business or event endpoints, then will provide exact name or types (keywords) and location, data source will receive these inputs and return the raw data result in real-time. The result will be displayed as the recommendation for the user to choose from. 
+* Google Maps Platform may be implemented for the purpose of showing graphical location with the coordinates (latitude, longitude) data returned by Yelp.
 
 ## *Epics*
 ***
