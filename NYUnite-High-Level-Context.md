@@ -1,6 +1,7 @@
 ## **High-Level Context Diagram**
 ***
 
+![High-Level Context Diagram](https://drive.google.com/file/d/1gN2lIw-R82C0CFkKSwJjBwZePJsodg5a/view?usp=sharing)
 
 ## **User Personas**
 ***
