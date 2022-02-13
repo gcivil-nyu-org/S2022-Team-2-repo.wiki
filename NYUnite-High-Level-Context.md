@@ -7,6 +7,7 @@
 ### **Administrator**
 
 ### **User**
+Users are NYU students who create an account and interact with the system. They will be able to sign up using a valid NYU email ID. Users can then proceed to customize their profiles, connect with friends through a friend request mechanism, chat with their connections and so on.
 
 ### **External Data Source**
 * Yelp Fusion will be the main external data source in providing business endpoints, event endpoints and featured events (updated by Yelp’s community managers).
