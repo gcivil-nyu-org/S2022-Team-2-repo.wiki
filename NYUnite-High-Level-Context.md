@@ -7,7 +7,7 @@
 ## **User Personas**
 ***
 ### **Administrator**
-Administrator is the one who is responsible to manage the database to perform regular maintenance of the system like routines meant to help performance, free up disk space, check for data errors, check for hardware faults, update internal statistics, and many other obscure (but important) things. Administrator will also be able to manage users to perform administrative tasks like creating and updating content, creating backups, sorting out software issues, etc. Whenever a user issues a report against any pernicious user activity, the administrator has to review these reported issues and take appropriate action against the user.
+Administrator is the one who is responsible for managing the database to perform regular maintenance of the system like routines meant to help performance, free up disk space, check for data errors, check for hardware faults, update internal statistics, and many other obscure (but important) things. The administrator will also be able to manage users to perform administrative tasks like creating and updating content, creating backups, sorting out software issues, etc. Whenever a user issues a report against any pernicious user activity, the administrator has to review these reported issues and take appropriate action against the user.
 
 ### **User**
 Users are NYU students who create an account and interact with the system. They will be able to sign up using a valid NYU email ID. Users can then proceed to customize their profiles, connect with friends through a friend request mechanism, chat with their connections and so on.
