@@ -1,6 +1,7 @@
 ## **High-Level Context Diagram**
 ***
 
+![High Level Context Diagram](https://user-images.githubusercontent.com/59707160/153778867-9724f3a7-3a32-4e0a-987c-2ce984fad49b.png)
 
 
 ## **User Personas**
