@@ -26,9 +26,9 @@ Yelp Fusion will be the main external data source in providing business endpoint
 * As an admin, I want to be able to maintain the database so that the data received is accurate and relevant.
 
 ### *Profile/Account Management - User*
-* As a user, I want to add or update preferences, so that I can keep my profile up to date.
 * As a user, I want to be able to create, update and delete my profile so that I can interact with the system.
 * As a user, I want to be able to log into my account using my username and password so that I can access my profile.
+* As a user, I want to add or update preferences, so that I can keep my profile up to date.
 * As a user, I want to be able to reset my password so that I can access my profile in case I get locked out.
 
 ### *Connection Management - User*
