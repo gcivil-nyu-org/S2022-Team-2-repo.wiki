@@ -3,12 +3,15 @@
 
 ### Log-in of Registered Users
 
+![Login](https://user-images.githubusercontent.com/60538557/155281051-56e4c6d8-9e22-4df9-8bf8-d7f351013044.jpeg)
+
 ### Updating Profile Preferences
 
 ### Friend Management
 ![Friend Management](https://user-images.githubusercontent.com/90651906/155256202-36883d58-42f9-46cf-9f6e-cd4a4d85d99e.png)
 
 ### Chat Functionality
+![Chat UML](https://user-images.githubusercontent.com/60538557/155281059-d74f421d-1659-4294-ac2f-36c5abed5eda.jpeg)
 
 ### Activity suggestions
 ![Business   Activity Recommendation - High-Level Design](https://user-images.githubusercontent.com/94646990/155256517-d933a2fb-899f-4a0b-b9c9-50485eca5c45.PNG)
