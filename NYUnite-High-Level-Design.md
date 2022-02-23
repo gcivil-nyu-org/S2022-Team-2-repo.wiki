@@ -6,6 +6,7 @@
 ### Updating Profile Preferences
 
 ### Friend Management
+![Friend Management](https://user-images.githubusercontent.com/90651906/155256202-36883d58-42f9-46cf-9f6e-cd4a4d85d99e.png)
 
 ### Chat Functionality
 
