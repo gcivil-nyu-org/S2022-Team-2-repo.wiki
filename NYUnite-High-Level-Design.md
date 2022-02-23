@@ -11,6 +11,7 @@
 ### Chat Functionality
 
 ### Activity suggestions
+![Business   Activity Recommendation - High-Level Design](https://user-images.githubusercontent.com/94646990/155256517-d933a2fb-899f-4a0b-b9c9-50485eca5c45.PNG)
 
 ### Reporting
 ![UML Reporting](https://user-images.githubusercontent.com/59707160/155256130-f7f429d3-89b0-438b-8591-ba65e389cec0.jpeg)
