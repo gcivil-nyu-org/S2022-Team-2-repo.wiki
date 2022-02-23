@@ -6,6 +6,8 @@
 ![Login](https://user-images.githubusercontent.com/60538557/155281051-56e4c6d8-9e22-4df9-8bf8-d7f351013044.jpeg)
 
 ### Updating Profile Preferences
+![UML_UpdateProfile_Preferences](https://user-images.githubusercontent.com/85683392/155411214-a9b00fe6-3fb3-4dd5-b0b2-d9ba62f600a1.jpeg)
+
 
 ### Friend Management
 ![Friend Management](https://user-images.githubusercontent.com/90651906/155256202-36883d58-42f9-46cf-9f6e-cd4a4d85d99e.png)
