@@ -3,7 +3,8 @@
 
 ### Log-in of Registered Users
 
-![Login](https://user-images.githubusercontent.com/60538557/155281051-56e4c6d8-9e22-4df9-8bf8-d7f351013044.jpeg)
+![Login](https://user-images.githubusercontent.com/60538557/155436028-87db26a9-0946-408a-ae78-d3a56f2b87c6.jpeg)
+
 
 ### Updating Profile Preferences
 ![UML_UpdateProfile_Preferences](https://user-images.githubusercontent.com/85683392/155411214-a9b00fe6-3fb3-4dd5-b0b2-d9ba62f600a1.jpeg)
