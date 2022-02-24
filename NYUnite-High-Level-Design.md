@@ -10,7 +10,8 @@
 
 
 ### Friend Management
-![Friend Management](https://user-images.githubusercontent.com/90651906/155256202-36883d58-42f9-46cf-9f6e-cd4a4d85d99e.png)
+![Friend Management](https://user-images.githubusercontent.com/90651906/155435506-77b1b5d0-8b44-4e88-8722-03d3afee210e.png)
+
 
 ### Chat Functionality
 ![Chat UML](https://user-images.githubusercontent.com/60538557/155281059-d74f421d-1659-4294-ac2f-36c5abed5eda.jpeg)
